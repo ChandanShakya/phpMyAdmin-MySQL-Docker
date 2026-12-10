@@ -7,14 +7,14 @@
 - phpMyAdmin
 
 ## How to run?
-- Install docker and docker-compose
+- Install Docker with the Compose plugin
 ```bash
 git clone https://github.com/ChandanShakya/phpMyAdmin-MySQL-Docker.git
 ```
 - cd phpMyAdmin-MySQL-Docker
 - To start the container;
 ```bash
-docker-compose up -d
+docker compose up -d --build
 ```
 > This will spin up a container with Apache, MySQL and PHP
 
@@ -32,13 +32,13 @@ open [localhost:8080](localhost:8080)
 ### To list the current running containers;
 
 ```bash
-docker-compose ps
+docker compose ps
 ```
 
 ### To stop the container
 
 ```bash
-docker-compose down
+docker compose down
 ```
 
 ### To list the volumes
